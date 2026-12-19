@@ -1,14 +1,5 @@
 [
   {
-    "date": "25/08/2026 10:07",
-    "traffic_light": "Verde",
-    "global_risk": 68.0,
-    "btc_cycle": 63.0,
-    "altseason_window": 67.0,
-    "tech_correlation": -0.0491,
-    "btc_price": 79078.62
-  },
-  {
     "date": "25/08/2026 11:02",
     "traffic_light": "Verde",
     "global_risk": 73.0,
@@ -4492,6 +4483,15 @@
   },
   {
     "date": "19/12/2026 17:13",
+    "traffic_light": "Amarelo",
+    "global_risk": 50,
+    "btc_cycle": 50,
+    "altseason_window": 50,
+    "tech_correlation": 0,
+    "btc_price": null
+  },
+  {
+    "date": "19/12/2026 20:50",
     "traffic_light": "Amarelo",
     "global_risk": 50,
     "btc_cycle": 50,
